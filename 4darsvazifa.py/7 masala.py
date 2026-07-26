@@ -6,10 +6,9 @@ for i in range(1, n + 1):
     sonlar.append(son)
 
 
- #print ("Manfiy sonlar: ")
+print ("Manfiy sonlar: ")
 for son in sonlar:
     if son < 0:
         print (son)
 
-print ("Manfiy sonlar: ")
  

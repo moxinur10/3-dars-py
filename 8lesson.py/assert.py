@@ -4,4 +4,4 @@ def calculator (a, b):
     assert b != 0, "2 - son 0 bo'lmasligi kerak"
 
     return a / b
-print (calculator(11.9, "5"))
+print (calculator(10.5, "9"))
